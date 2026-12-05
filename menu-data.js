@@ -350,7 +350,7 @@ window.MENU_DATA = {
       "flags": [
         "photo_needs_owner_ok"
       ],
-      "photo": null,
+      "photo": "g21",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": []
@@ -366,7 +366,7 @@ window.MENU_DATA = {
       "flags": [
         "photo_needs_owner_ok"
       ],
-      "photo": null,
+      "photo": "g19",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": []
@@ -486,7 +486,7 @@ window.MENU_DATA = {
       "flags": [
         "meaning_unclear"
       ],
-      "photo": null,
+      "photo": "wd_duo",
       "badges": []
     },
     {
@@ -500,7 +500,7 @@ window.MENU_DATA = {
       "flags": [
         "meaning_unclear"
       ],
-      "photo": null,
+      "photo": "wd_duo",
       "badges": []
     },
     {
@@ -524,7 +524,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 130,
       "flags": [],
-      "photo": null,
+      "photo": "g35",
       "badges": []
     },
     {
@@ -536,7 +536,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 130,
       "flags": [],
-      "photo": null,
+      "photo": "wd_king_shrimp",
       "badges": []
     },
     {
@@ -548,7 +548,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 110,
       "flags": [],
-      "photo": null,
+      "photo": "g17",
       "badges": []
     },
     {
@@ -574,7 +574,7 @@ window.MENU_DATA = {
         "photo_needs_owner_ok"
       ],
       "owner_he": "משקל (מעורב)",
-      "photo": null,
+      "photo": "wd_mixed_grill",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": [],
@@ -589,7 +589,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 150,
       "flags": [],
-      "photo": null,
+      "photo": "wd_deluxe",
       "badges": []
     },
     {
@@ -615,7 +615,7 @@ window.MENU_DATA = {
         "name_uncertain",
         "photo_needs_owner_ok"
       ],
-      "photo": null,
+      "photo": "wd_ribs",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": [],
@@ -688,7 +688,7 @@ window.MENU_DATA = {
       "desc_ar": "",
       "desc_he": "",
       "flags": [],
-      "photo": null,
+      "photo": "wd_chicken",
       "badges": [],
       "price": 95
     },
@@ -712,7 +712,7 @@ window.MENU_DATA = {
       "desc_ar": "",
       "desc_he": "",
       "flags": [],
-      "photo": null,
+      "photo": "gn5",
       "badges": [],
       "price": 95
     },
@@ -726,7 +726,7 @@ window.MENU_DATA = {
       "flags": [
         "photo_needs_owner_ok"
       ],
-      "photo": null,
+      "photo": "wd_shrimp_fried",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": [],
@@ -743,7 +743,7 @@ window.MENU_DATA = {
         "sauce_unknown",
         "photo_needs_owner_ok"
       ],
-      "photo": null,
+      "photo": "wd_shrimp_cooked",
       "desc_short_ar": "",
       "desc_short_he": "",
       "badges": [],
@@ -844,7 +844,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "flags": [],
       "owner_he": "מיקס",
-      "photo": null,
+      "photo": "wd_seafood_mix",
       "badges": [],
       "price": 100
     },
@@ -857,7 +857,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 110,
       "flags": [],
-      "photo": null,
+      "photo": "wd_shrimp_mokram",
       "badges": []
     },
     {
@@ -895,7 +895,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 95,
       "flags": [],
-      "photo": null,
+      "photo": "wd_chicken_noodles",
       "badges": []
     },
     {
@@ -1807,6 +1807,61 @@ window.MENU_DATA = {
       "alt_ar": "شقف خروف",
       "alt_he": "שיפודי טלה",
       "name_source": "restaurant, marketing group 2026-11-20"
+    },
+    "wd_ribs": {
+      "alt_ar": "ريش",
+      "alt_he": "צלעות",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_duo": {
+      "alt_ar": "دويت فيليه",
+      "alt_he": "דואט פילה",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_king_shrimp": {
+      "alt_ar": "شريمبس الملك",
+      "alt_he": "שרימפס המלך",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_mixed_grill": {
+      "alt_ar": "مشكّل لحوم",
+      "alt_he": "מיקס בשרים",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_shrimp_fried": {
+      "alt_ar": "شريمبس مقلي",
+      "alt_he": "שרימפס מטוגן",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_shrimp_cooked": {
+      "alt_ar": "شريمبس مطبوخ",
+      "alt_he": "שרימפס מבושל",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_shrimp_mokram": {
+      "alt_ar": "شريمبس موكرام",
+      "alt_he": "שרימפס מוקרם",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_seafood_mix": {
+      "alt_ar": "ميكس شريمبس وكلماري",
+      "alt_he": "מיקס שרימפס וקלמרי",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_chicken": {
+      "alt_ar": "صدر دجاج",
+      "alt_he": "חזה עוף",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_deluxe": {
+      "alt_ar": "مشكّل ديلوكس",
+      "alt_he": "מיקס דלוקס",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "wd_chicken_noodles": {
+      "alt_ar": "نودلز مع صدر دجاج",
+      "alt_he": "נודלס עם חזה עוף",
+      "name_source": "restaurant, marketing group 2026-11-17..23"
     }
   },
   "_owner_questions": [
