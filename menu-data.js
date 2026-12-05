@@ -348,7 +348,7 @@ window.MENU_DATA = {
       "desc_he": "",
       "price": 45,
       "flags": [],
-      "photo": null,
+      "photo": "g24",
       "badges": []
     },
     {
@@ -1441,10 +1441,11 @@ window.MENU_DATA = {
     "g24": {
       "src_id": 24,
       "frame": "card",
-      "alt_ar": "باذنجان بصلصة كريمية",
-      "alt_he": "חציל ברוטב שמנת",
+      "alt_ar": "فطر محشي",
+      "alt_he": "פטריות ממולאות",
       "confidence": "H",
-      "use": "atmosphere"
+      "use": "atmosphere",
+      "name_source": "owner in chat 2026-12-06"
     },
     "g16": {
       "src_id": 16,
