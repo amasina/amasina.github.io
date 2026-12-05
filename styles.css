@@ -218,4 +218,6 @@ img.fade.ld{opacity:1}
 
 /* chef's videos (9:16 reels) */
 .reels figure{width:58%}
+.guest figure{width:86%}
+.guest .ph{aspect-ratio:1440/1910;border-radius:6px}
 .reels video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--bg-2)}

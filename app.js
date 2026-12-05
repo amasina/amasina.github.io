@@ -265,6 +265,16 @@
     menu.append(h('section', 'sec kitchen', { 'aria-label': 'gallery' }, [tx(h('h3', 'gal-title'), KG, 'title'), strip(KG.items)]));
   }
 
+  /* guests' handwritten notes: the restaurant's Instagram post, used as-is; tap opens the full image */
+  const GB = M.guestbook;
+  if (GB && GB.items && GB.items.length) {
+    const box = h('div', 'gal guest', null, GB.items.filter(k => P[k]).map(k => h('figure', null, null, [
+      h('a', 'ph', { href: IMG + k + '-1080.webp', target: '_blank', rel: 'noopener' },
+        [photoImg(k, '(min-width:600px) 480px, 86vw', [720, 1080], 1080, 1432)])
+    ])));
+    menu.append(h('section', 'sec guest-sec', null, [tx(h('h3', 'gal-title'), GB, 'title'), box]));
+  }
+
   /* chef's videos: muted loops that play only while on screen; tap-to-play with controls for reduced motion */
   const RL = M.reels;
   if (RL && RL.items && RL.items.length) {

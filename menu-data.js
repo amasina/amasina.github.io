@@ -180,6 +180,18 @@ window.MENU_DATA = {
           "alt_he": "סלט בסלסלת לחם פריכה"
         }
       ]
+    },
+    "guestbook": {
+      "title_ar": "شو بكتبولنا زباينّا",
+      "title_he": "מה האורחים כותבים לנו",
+      "_source": "restaurant Instagram post DgIuUUkjTAc, 2026-11-24 (5 images, used as-is)",
+      "items": [
+        "gb1",
+        "gb2",
+        "gb3",
+        "gb4",
+        "gb5"
+      ]
     }
   },
   "sections": [
@@ -1862,6 +1874,31 @@ window.MENU_DATA = {
       "alt_ar": "نودلز مع صدر دجاج",
       "alt_he": "נודלס עם חזה עוף",
       "name_source": "restaurant, marketing group 2026-11-17..23"
+    },
+    "gb1": {
+      "alt_ar": "ملاحظة بخط يد أحد زبائن أماسينا",
+      "alt_he": "פתק בכתב יד של אורח באמסינה",
+      "name_source": "restaurant Instagram 2026-11-24"
+    },
+    "gb2": {
+      "alt_ar": "ملاحظة بخط يد أحد زبائن أماسينا",
+      "alt_he": "פתק בכתב יד של אורח באמסינה",
+      "name_source": "restaurant Instagram 2026-11-24"
+    },
+    "gb3": {
+      "alt_ar": "ملاحظة بخط يد أحد زبائن أماسينا",
+      "alt_he": "פתק בכתב יד של אורח באמסינה",
+      "name_source": "restaurant Instagram 2026-11-24"
+    },
+    "gb4": {
+      "alt_ar": "ملاحظة بخط يد أحد زبائن أماسينا",
+      "alt_he": "פתק בכתב יד של אורח באמסינה",
+      "name_source": "restaurant Instagram 2026-11-24"
+    },
+    "gb5": {
+      "alt_ar": "هاي الصفحة ظلّت فاضية إلك",
+      "alt_he": "הדף הזה נשאר ריק בשבילך",
+      "name_source": "restaurant Instagram 2026-11-24"
     }
   },
   "_owner_questions": [
